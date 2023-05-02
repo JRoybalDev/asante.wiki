@@ -1,1 +1,1 @@
-Welcome to the joe wiki!
+Welcome to the asante wiki!
