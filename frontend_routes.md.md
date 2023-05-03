@@ -47,13 +47,5 @@ This page displays all User boards
 
 * `GET /boards`
 * `POST /boards`
-
-
-## `/boards/{board_id}`
-
-### User board by id
-
-This page displays the Board at the specified id
-
 * `GET /boards/{board_id}`
-* ``
+* `DELETE /boards/{board_id}`
