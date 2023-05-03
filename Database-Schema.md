@@ -5,7 +5,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| name        | string    | not null                 |
+| name        | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
@@ -21,7 +21,8 @@
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-* `userId` references `users` table
+* `task_id` references `tasks` table
+* `board_id` references `boards` table
 
 ## `tasks`
 
