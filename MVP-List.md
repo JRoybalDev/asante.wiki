@@ -1,17 +1,17 @@
 MVP List
 
-Asante, an Asana clone, is a website for users to manage projects.
+Asante, an Asana clone, is a website for users to manage boards.
 
 1. New account creation, log in, log out, and guest/demo login
     - Users can sign up, log in, and log out.
     - Users can use a demo log in to try the site.
     - Users can't use ANY features without logging in.
-    - Logged in users are directed to their dashboard/homepage where it displays their tasks, projects, and frequent collaborators.
+    - Logged in users are directed to their dashboard/homepage where it displays their tasks, boards, and frequent collaborators.
     - Logged out users are directed to the landing page.
 
 2. Project Creation & Management
     - Users can create new projects.
-    - Users can set project goals and deadlines.
+    - Users can set board goals and deadlines.
     - Users can set priority tags + due dates for tasks.
 
 3. Columns Management
