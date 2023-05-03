@@ -1,38 +1,34 @@
 MVP List
 
-FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
+Asante, an Asana clone, is a website for users to manage projects.
+
 1. New account creation, log in, log out, and guest/demo login
+    - Users can sign up, log in, and log out.
+    - Users can use a demo log in to try the site.
+    - Users can't use ANY features without logging in.
+    - Logged in users are directed to their dashboard/homepage where it displays their tasks, projects, and frequent collaborators.
+    - Logged out users are directed to the landing page.
 
-    Users can sign up, log in, and log out.
-    Users can use a demo log in to try the site.
-    Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
-    Logged in users are directed to their profile page which displays their fauxtweets.
-    Logged out users are directed to a page displaying several recent fauxtweets.
+2. Project Creation & Management
+    - Users can create new projects.
+    - Users can set project goals and deadlines.
+    - Users can set priority tags + due dates for tasks.
 
-2. FauxTweets
+3. Columns Management
+    - Users can create columns on a board
+    - Users can update columns on a board
+    - Users can view columns on a board
+    - Users can delete columns on a board
+    - Users can rearrange columns on a board in any order
 
-    Logged in users can post fauxtweets.
-    Logged in users can edit and delete their own fauxtweets.
-    All users can view a sampling of the most recent fauxtweets.
+4. Task Management
+    - Users can view their assigned tasks and deadlines in a task list or calendar view.
+    - Users can set reminders for tasks and deadlines.
+    - Users can mark tasks as complete or incomplete.
+    - Users can track the time the time they’ve spent on tasks.
+    - Users can rearrange task in any column in any order
 
-3. FauxComments
-
-    Logged in users can post fauxcomments on fauxtweets.
-    Logged in users can edit and delete their own fauxcomments.
-    All users can view fauxcomments on fauxtweets.
-
-4. FauxLikes
-
-    Logged in users can fauxlike fauxtweets and fauxcomments.
-    Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
-    All users can see how many users have fauxliked a fauxtweet or fauxcomment.
-
-5. FauxTags
-
-    Logged in users can add fauxtags to their fauxtweets.
-    All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
-
-6. Bonus Features
-
-    Display a list of recent commonly used fauxtags.
-    Users can search for other users to view all of their fauxtweets.
+5. Profiles
+    - Users can view their profile details
+    - Users can update their profile details
+    - Users can delete their profile
