@@ -1,5 +1,7 @@
 # **Database Schema**
 
+[Database Diagram](https://imgur.com/a/CjCl0FD)
+
 ## `boards`
 
 | column name | data type | details                   |
@@ -7,7 +9,7 @@
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
 | created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 ## `sections`
 
@@ -19,7 +21,7 @@
 | task_id     | integer   | not null, foreign key |
 | board_id    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `task_id` references `tasks` table
 * `board_id` references `boards` table
@@ -35,7 +37,7 @@
 | description   | text      |                       |
 | user_id       | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `user_id` references `users` table
 
@@ -48,3 +50,5 @@
 | email         | string    | not null                       |
 | about_me      | text      |                                |
 | profile_pic_url| string   |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
