@@ -9,8 +9,8 @@ Asante, an Asana clone, is a website for users to manage boards.
     - Logged in users are directed to their dashboard/homepage where it displays their tasks, boards, and frequent collaborators.
     - Logged out users are directed to the landing page.
 
-2. Project Creation & Management
-    - Users can create new projects.
+2. Board Creation & Management
+    - Users can create new boards.
     - Users can set board goals and deadlines.
     - Users can set priority tags + due dates for tasks.
 
