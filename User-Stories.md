@@ -48,7 +48,7 @@
 ### Viewing Boards
 
 * I want to be able to view a selection of my most recent Boards.
-  * When I'm on the `/dashboard/:user_id` or `/profile/:user_id` page:
+  * When I'm on the `/home` or `/profile` page:
     * I can view the ten most recently posted Boards.
       * So that I can track which Boards I am working on.
 
