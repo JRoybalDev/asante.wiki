@@ -2,11 +2,14 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+1. `/boards`
 
 * `GET /boards`
 * `POST /boards`
 * `GET /boards/{board_id}`
 * `DELETE /boards/{board_id}`
+
+2. '/sections'
 
 * `GET /sections/{board_id}`
 * `POST /sections/{board_id}`
