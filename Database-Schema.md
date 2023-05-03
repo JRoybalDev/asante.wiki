@@ -1,6 +1,6 @@
 # **Database Diagram**
 
-![Database Diagram](https://i.imgur.com/miiuchD.png)
+![Database Diagram](https://imgur.com/gallery/tdgMc0z.png)
 
 # **Database Tables**
 
@@ -23,12 +23,10 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | order       | integer   | not null              |
-| task_id     | integer   | not null, foreign key |
 | board_id    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* `task_id` references `tasks` table
 * `board_id` references `boards` table
 
 ## `tasks`
@@ -40,10 +38,12 @@
 | order         | integer   | not null              |
 | due_date      | datetime  |                       |
 | description   | text      |                       |
+| section_id    | integer   | not null, foreign key |
 | user_id       | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
+* `section_id` references `sections` table
 * `user_id` references `users` table
 
 ## `users`
