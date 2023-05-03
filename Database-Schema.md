@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Database Diagram](https://imgur.com/a/CjCl0FD)
+![](https://imgur.com/a/CjCl0FD)
 
 ## `boards`
 
