@@ -57,13 +57,6 @@
     * I can view the content of the Board, as well as the associated Sections and Tasks.
       * So that I can update the tasks, and the section they belong to.
 
-### Updating Boards (TBD)
-
-* I want to be able to edit my Boards by clicking an Edit button associated with the Board anywhere that Board appears.
-  * When I'm on the `/dashboard`, `/boards/:board_id` pages:
-    * I can click "Edit" to make permanent changes to Boards I have created.
-      * So that I can fix any errors I make in my Boards or update deadlines as needed.
-
 ### Deleting Board (TBD)
 
 * I want to be able to delete my Boards by clicking a Delete button associated with the Board anywhere that Board appears.
