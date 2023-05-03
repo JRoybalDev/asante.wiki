@@ -2,27 +2,31 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-* `/boards`
+* `/Boards`
 
    * `GET /boards`
-* `POST /boards`
-* `GET /boards/{board_id}`
-* `DELETE /boards/{board_id}`
+   * `POST /boards`
+   * `GET /boards/{board_id}`
+   * `DELETE /boards/{board_id}`
 
-* `/sections`
+* `/Sections`
 
- * `GET /sections/{board_id}`
-* `POST /sections/{board_id}`
-* `GET /sections/{section_id}`
-* `PUT /sections/{section_id}`
-* `DELETE /sections/{section_id}`
+   * `GET /sections/{board_id}`
+   * `POST /sections/{board_id}`
+   * `GET /sections/{section_id}`
+   * `PUT /sections/{section_id}`
+   * `DELETE /sections/{section_id}`
 
-* `GET /tasks`
-* `POST /tasks`
-* `GET /tasks/{task_id}`
-* `PUT /tasks/{task_id}`
-* `DELETE /tasks/{task_id}`
+* `/Tasks`
 
-* `GET /profile`
-* `PUT /profile`
-* `DELETE /profile`
+   * `GET /tasks`
+   * `POST /tasks`
+   * `GET /tasks/{task_id}`
+   * `PUT /tasks/{task_id}`
+   * `DELETE /tasks/{task_id}`
+
+* `/Profile`
+
+   * `GET /profile`
+   * `PUT /profile`
+   * `DELETE /profile`
