@@ -57,24 +57,3 @@ This page displays the Board at the specified id
 
 * `GET /boards/{board_id}`
 * ``
-
-GET /boards
-POST /boards
-GET /boards/{board_id}
-DELETE /boards/{board_id}
-
-GET /sections/{board_id}
-POST /sections/{board_id}
-GET /sections/{section_id}
-PUT /sections/{section_id}
-DELETE /sections/{section_id}
-
-GET /tasks
-POST /tasks
-GET /tasks/{task_id}
-PUT /tasks/{task_id}
-DELETE /tasks/{task_id}
-
-GET /profile
-PUT /profile
-DELETE /profile
