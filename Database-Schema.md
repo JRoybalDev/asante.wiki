@@ -1,50 +1,49 @@
 # **Database Schema**
 
-## `users`
+## `boards`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| username    | string    | not null,                 |
-| email       | string    | not null, indexed, unique |
+| name        | string    | not null                 |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
-## `fauxtweets`
+## `sections`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| content     | string    | not null              |
-| userId      | integer   | not null, foreign key |
+| name        | string    | not null              |
+| order       | integer   | not null              |
+| task_id     | integer   | not null, foreign key |
+| board_id    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
 * `userId` references `users` table
 
-## `fauxcomments`
+## `tasks`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
+| name          | string    | not null              |
+| order         | integer   | not null              |
+| due_date      | datetime  |                       |
+| description   | text      |                       |
+| user_id       | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
-* `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
+* `user_id` references `users` table
 
-## `fauxlikes`
+## `users`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
-
-* `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
+| name          | string    | not null                       |
+| email         | string    | not null                       |
+| about_me      | text      |                                |
+| profile_pic_url| string   |                                |
