@@ -8,11 +8,11 @@ This web app uses the following API routes to dynamically update the page to cre
    * `POST /boards`
    * `GET /boards/{board_id}`
    * `DELETE /boards/{board_id}`
+   * `GET /boards/{board_id}/sections`
+   * `POST /boards/{board_id}/sections`
 
 * `/Sections`
 
-   * `GET /sections/{board_id}`
-   * `POST /sections/{board_id}`
    * `GET /sections/{section_id}`
    * `PUT /sections/{section_id}`
    * `DELETE /sections/{section_id}`
