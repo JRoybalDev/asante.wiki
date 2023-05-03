@@ -1,6 +1,8 @@
-# **Database Schema**
+# **Database Diagram**
 
 ![Database Diagram](https://i.imgur.com/miiuchD.png)
+
+# **Database Tables**
 
 ## `boards`
 
